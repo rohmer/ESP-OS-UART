@@ -126,7 +126,7 @@ set_property(GLOBAL PROPERTY ESPOS_PEER_driver_twai_REPO "https://github.com/roh
 set_property(GLOBAL PROPERTY ESPOS_PEER_driver_twai_REF "825dc3be51ae7c50c0bd68e0bdd56455e30d9b87")
 set_property(GLOBAL PROPERTY ESPOS_PEER_driver_twai_NAME "ESP-OS-TWAI")
 set_property(GLOBAL PROPERTY ESPOS_PEER_driver_uart_REPO "https://github.com/rohmer/ESP-OS-UART.git")
-set_property(GLOBAL PROPERTY ESPOS_PEER_driver_uart_REF "")
+set_property(GLOBAL PROPERTY ESPOS_PEER_driver_uart_REF "1c4137322757fd2db47cdd0f89931657e2543f1a")
 set_property(GLOBAL PROPERTY ESPOS_PEER_driver_uart_NAME "ESP-OS-UART")
 set_property(GLOBAL PROPERTY ESPOS_PEER_driver_core_REPO "https://github.com/rohmer/ESP-OS-DriverCore.git")
 set_property(GLOBAL PROPERTY ESPOS_PEER_driver_core_REF "e79142cd302554d1c85aea81f349fef5145b5ac1")

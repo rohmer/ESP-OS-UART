@@ -522,7 +522,7 @@
       ],
       "test_dependency_ids": [],
       "url": "https://github.com/rohmer/ESP-OS-UART.git",
-      "commit": ""
+      "commit": "1c4137322757fd2db47cdd0f89931657e2543f1a"
     },
     {
       "id": "driver_core",
